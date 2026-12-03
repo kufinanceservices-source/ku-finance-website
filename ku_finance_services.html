@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KU Finance Services</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#06142E',
+                        gold: '#C5A059',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a38245;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-gold selection:text-navy">
+
+    <!-- Header / Navigation -->
+    <header class="bg-navy text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded bg-gold flex items-center justify-center text-navy font-bold text-xl">
+                        KU
+                    </div>
+                    <span class="font-bold text-2xl tracking-wide uppercase">Finance <span class="text-gold">Services</span></span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-gold transition-colors font-medium">Home</a>
+                    <a href="#services" class="hover:text-gold transition-colors font-medium">Services</a>
+                    <a href="#apply" class="hover:text-gold transition-colors font-medium">Apply Now</a>
+                    <a href="#contact" class="hover:text-gold transition-colors font-medium">Contact</a>
+                </nav>
+                <div class="md:hidden">
+                    <button class="text-white hover:text-gold focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-navy relative overflow-hidden pt-20 pb-32">
+        <div class="absolute inset-0 opacity-10">
+            <!-- Decorative background pattern -->
+            <svg class="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M0 40L40 0H20L0 20M40 40V20L20 40" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-pattern)" class="text-gold"/>
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 mb-8 backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                <span class="text-sm font-medium text-gray-200 tracking-wider uppercase">KU Finance Firm</span>
+            </div>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                BUILDING A WEALTHIER <br class="hidden md:block" />
+                <span class="text-gold">TOMORROW</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Premier financial solutions tailored to your unique needs. Whether it's for your home, business, or personal goals, we are here to help you grow.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#apply" class="px-8 py-4 bg-gold hover:bg-yellow-600 text-navy font-bold rounded-lg shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    Start Your Application
+                </a>
+                <a href="#services" class="px-8 py-4 bg-transparent border-2 border-white/30 hover:border-gold text-white font-bold rounded-lg transition-all duration-300 transform hover:-translate-y-1">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-gold font-bold tracking-wider uppercase text-sm mb-3">Our Offerings</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-navy mb-6">Comprehensive Financial Solutions</h3>
+                <p class="text-gray-600 text-lg">
+                    We offer a wide suite of specialized loan services designed to support your personal and professional ambitions with highly competitive terms.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Vehicle Loans -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-xl hover:border-gold/50 transition-all duration-300 group text-center">
+                    <div class="w-16 h-16 mx-auto bg-navy text-gold rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-car text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy mb-3">Vehicle Loans</h4>
+                    <p class="text-gray-600">
+                        Drive your dream car today with our flexible and low-interest vehicle financing options.
+                    </p>
+                </div>
+
+                <!-- Home Loans -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-xl hover:border-gold/50 transition-all duration-300 group text-center">
+                    <div class="w-16 h-16 mx-auto bg-navy text-gold rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-home text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy mb-3">Home Loans</h4>
+                    <p class="text-gray-600">
+                        Build or buy your dream house with hassle-free processing and competitive interest rates.
+                    </p>
+                </div>
+
+                <!-- Business Loans -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-xl hover:border-gold/50 transition-all duration-300 group text-center">
+                    <div class="w-16 h-16 mx-auto bg-navy text-gold rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-building text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy mb-3">Business Loans</h4>
+                    <p class="text-gray-600">
+                        Scale your enterprise to new heights with quick capital injections and business-friendly terms.
+                    </p>
+                </div>
+
+                <!-- Personal Loans -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-xl hover:border-gold/50 transition-all duration-300 group text-center">
+                    <div class="w-16 h-16 mx-auto bg-navy text-gold rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-user text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy mb-3">Personal Loans</h4>
+                    <p class="text-gray-600">
+                        Meet your urgent financial requirements easily with our quick-approval personal loans.
+                    </p>
+                </div>
+
+                <!-- Mortgage Loans -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-xl hover:border-gold/50 transition-all duration-300 group text-center">
+                    <div class="w-16 h-16 mx-auto bg-navy text-gold rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-house-user text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy mb-3">Mortgage Loans</h4>
+                    <p class="text-gray-600">
+                        Unlock the value of your property with secure mortgage solutions designed for substantial needs.
+                    </p>
+                </div>
+
+                <!-- Machinery Loans -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-xl hover:border-gold/50 transition-all duration-300 group text-center">
+                    <div class="w-16 h-16 mx-auto bg-navy text-gold rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-tractor text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy mb-3">Machinery Loans</h4>
+                    <p class="text-gray-600">
+                        Upgrade your industrial capacity with specialized financing for heavy machinery and equipment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form Section -->
+    <section id="apply" class="py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-gold font-bold tracking-wider uppercase text-sm mb-3">Get Started</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-navy mb-4">Client Application Form</h3>
+                <p class="text-gray-600">Provide your details below and our financial advisors will get in touch with you shortly.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 border border-slate-200">
+                <form action="[https://formspree.io/f/YOUR_UNIQUE_CODE](https://formspree.io/f/YOUR_UNIQUE_CODE)" method="POST">                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Full Name -->
+                        <div>
+                            <label for="fullName" class="block text-sm font-semibold text-navy mb-2">Full Name <span class="text-red-500">*</span></label>
+                            <input type="text" id="fullName" name="fullName" required class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all" placeholder="e.g. John Doe">
+                        </div>
+                        <!-- Phone Number -->
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold text-navy mb-2">Phone Number <span class="text-red-500">*</span></label>
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all" placeholder="+91 98765 43210">
+                        </div>
+                        <!-- Email -->
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-navy mb-2">Email Address <span class="text-red-500">*</span></label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all" placeholder="johndoe@example.com">
+                        </div>
+                        <!-- PAN Card -->
+                        <div>
+                            <label for="pan" class="block text-sm font-semibold text-navy mb-2">PAN Card Number <span class="text-red-500">*</span></label>
+                            <input type="text" id="pan" name="pan" required class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all uppercase" placeholder="ABCDE1234F">
+                        </div>
+                    </div>
+
+                    <!-- Address -->
+                    <div>
+                        <label for="address" class="block text-sm font-semibold text-navy mb-2">Full Address <span class="text-red-500">*</span></label>
+                        <textarea id="address" name="address" required rows="3" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all resize-none" placeholder="Enter your full residential or business address..."></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Monthly Income -->
+                        <div>
+                            <label for="income" class="block text-sm font-semibold text-navy mb-2">Monthly Income (₹)</label>
+                            <input type="number" id="income" name="income" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all" placeholder="e.g. 50000">
+                        </div>
+                        <!-- Desired Loan Amount -->
+                        <div>
+                            <label for="loanAmount" class="block text-sm font-semibold text-navy mb-2">Desired Loan Amount (₹) <span class="text-red-500">*</span></label>
+                            <input type="number" id="loanAmount" name="loanAmount" required class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all" placeholder="e.g. 1000000">
+                        </div>
+                    </div>
+
+                    <!-- Existing Loan Details -->
+                    <div>
+                        <label for="existingLoanDetails" class="block text-sm font-semibold text-navy mb-2">Existing Loan Details</label>
+                        <textarea id="existingLoanDetails" name="existingLoanDetails" rows="2" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 focus:ring-2 focus:ring-gold focus:border-gold outline-none transition-all resize-none" placeholder="List any existing loans, EMI amounts, or write 'None' if applicable..."></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-navy hover:bg-slate-800 text-white font-bold py-4 px-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+                            Submit Application
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="bg-navy text-white pt-16 pb-8 border-t-4 border-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
+                
+                <!-- Brand & About -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded bg-gold flex items-center justify-center text-navy font-bold text-xl">
+                            KU
+                        </div>
+                        <span class="font-bold text-2xl tracking-wide uppercase">Finance <span class="text-gold">Services</span></span>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Building a wealthier tomorrow. We empower individuals and enterprises with expert financial solutions and steadfast support.
+                    </p>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 hover:bg-gold hover:text-navy rounded transition-colors duration-300 text-sm font-medium">
+                        <i class="fa-brands fa-github text-lg"></i> Follow us on GitHub
+                    </a>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-2">
+                    <h4 class="text-lg font-bold text-gold mb-6 uppercase tracking-wider">Contact Information</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-gold shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold mb-1">Office Address</h5>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Opp saibaba temple, Tanuku Road,<br>
+                                    8-11-3, Juvvalapalem,<br>
+                                    Tadepalligudem, Andhra Pradesh, 534102
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-gold shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold mb-1">Phone</h5>
+                                    <p class="text-gray-300 text-sm">9347271443</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-gold shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold mb-1">Email</h5>
+                                    <a href="mailto:kufinanceservices@gmail.com" class="text-gray-300 text-sm hover:text-gold transition-colors">
+                                        kufinanceservices@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2026 KU Finance Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
