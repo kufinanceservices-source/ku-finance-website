@@ -57,7 +57,31 @@
             opacity: 1;
             transform: scale(1);
         }
-    </style>
+        /* Keep the mobile page concise while preserving the full desktop layout. */
+        @media (max-width: 639px) {
+            #home { padding-top: 2.5rem; padding-bottom: 3rem; }
+            #home .inline-flex.rounded-full { margin-bottom: 1rem; }
+            #home h1 { font-size: 1.85rem; line-height: 1.15; margin-bottom: .75rem; }
+            #home p { margin-bottom: 1.25rem; }
+            #home a { padding-top: .75rem; padding-bottom: .75rem; }
+            #services, #apply { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+            #services > div > div:first-child { margin-bottom: 1.5rem; }
+            #services > div > div:first-child h3 { margin-bottom: .5rem; }
+            #services > div > div:first-child p { font-size: .875rem; }
+            #services .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+            #services .grid > div { padding: .875rem .625rem; border-radius: .75rem; }
+            #services .grid > div > div > div { width: 2.5rem; height: 2.5rem; margin-bottom: .5rem; }
+            #services .grid > div h4 { font-size: .875rem; line-height: 1.25rem; margin-bottom: .5rem; }
+            #services .grid > div p { display: none; }
+            #services .grid > div button { font-size: .7rem; line-height: 1rem; }
+            #apply > div > div:first-child { margin-bottom: 1.25rem; }
+            footer { padding-top: 2.5rem; }
+            footer .grid { gap: 1.5rem; margin-bottom: 1.5rem; }
+            footer .grid > div:first-child p { margin-bottom: 1rem; }
+            footer .grid > div:last-child h4 { margin-bottom: 1rem; }
+            footer .grid > div:last-child .grid { gap: 1rem; }
+            footer > div > p { margin-bottom: 1rem; }
+        }    </style>
 </head>
 <body class="text-gray-800 antialiased selection:bg-gold selection:text-navy">
 
