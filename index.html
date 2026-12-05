@@ -57,31 +57,6 @@
             opacity: 1;
             transform: scale(1);
         }
-        /* Keep the mobile page concise while preserving the full desktop layout. */
-        @media (max-width: 639px) {
-            #home { padding-top: 2.5rem; padding-bottom: 3rem; }
-            #home .inline-flex.rounded-full { margin-bottom: 1rem; }
-            #home h1 { font-size: 1.85rem; line-height: 1.15; margin-bottom: .75rem; }
-            #home p { margin-bottom: 1.25rem; }
-            #home a { padding-top: .75rem; padding-bottom: .75rem; }
-            #services, #apply { padding-top: 2.5rem; padding-bottom: 2.5rem; }
-            #services > div > div:first-child { margin-bottom: 1.5rem; }
-            #services > div > div:first-child h3 { margin-bottom: .5rem; }
-            #services > div > div:first-child p { font-size: .875rem; }
-            #services .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
-            #services .grid > div { padding: .875rem .625rem; border-radius: .75rem; }
-            #services .grid > div > div > div { width: 2.5rem; height: 2.5rem; margin-bottom: .5rem; }
-            #services .grid > div h4 { font-size: .875rem; line-height: 1.25rem; margin-bottom: .5rem; }
-            #services .grid > div p { display: none; }
-            #services .grid > div button { font-size: .7rem; line-height: 1rem; }
-            #apply > div > div:first-child { margin-bottom: 1.25rem; }
-            footer { padding-top: 2.5rem; }
-            footer .grid { gap: 1.5rem; margin-bottom: 1.5rem; }
-            footer .grid > div:first-child p { margin-bottom: 1rem; }
-            footer .grid > div:last-child h4 { margin-bottom: 1rem; }
-            footer .grid > div:last-child .grid { gap: 1rem; }
-            footer > div > p { margin-bottom: 1rem; }
-        }
     </style>
 </head>
 <body class="text-gray-800 antialiased selection:bg-gold selection:text-navy">
@@ -103,23 +78,15 @@
                     <a href="#services" class="hover:text-gold transition-colors font-medium">Services</a>
                     <a href="#apply" class="hover:text-gold transition-colors font-medium">Apply Now</a>
                     <a href="#contact" class="hover:text-gold transition-colors font-medium">Contact</a>
-                    <div class="flex items-center gap-2.5">
-                        <a href="tel:+919347271443" class="inline-flex items-center gap-2 px-4 py-2 bg-gold hover:bg-yellow-600 text-navy font-bold rounded-lg text-sm transition-colors">
-                            <i class="fa-solid fa-phone"></i> 9347271443
-                        </a>
-                        <a href="https://wa.me/message/M5NHQHBYIFCAB1" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="inline-flex items-center gap-2 px-3.5 py-2 bg-green-600 hover:bg-green-700 text-white font-bold rounded-lg text-sm transition-colors">
-                            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
-                        </a>
-                    </div>
+                    <a href="tel:+919347271443" class="inline-flex items-center gap-2 px-4 py-2 bg-gold hover:bg-yellow-600 text-navy font-bold rounded-lg text-sm transition-colors">
+                        <i class="fa-solid fa-phone"></i> 9347271443
+                    </a>
                 </nav>
 
                 <!-- Mobile Hamburger Button -->
                 <div class="md:hidden flex items-center gap-2">
                     <a href="tel:+919347271443" aria-label="Call Now" class="p-2 text-gold hover:text-yellow-400">
                         <i class="fa-solid fa-phone text-lg"></i>
-                    </a>
-                    <a href="https://wa.me/message/M5NHQHBYIFCAB1" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="p-2 text-green-400 hover:text-green-300">
-                        <i class="fa-brands fa-whatsapp text-xl"></i>
                     </a>
                     <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" class="text-white hover:text-gold focus:outline-none p-2">
                         <i id="mobile-menu-icon" class="fa-solid fa-bars text-2xl"></i>
@@ -196,7 +163,7 @@
                         </p>
                     </div>
                     <button type="button" onclick="selectServiceLoan('Vehicle Loan')" class="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-navy hover:text-gold transition-colors">
-                        Enquire for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        Apply for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
                     </button>
                 </div>
 
@@ -212,7 +179,7 @@
                         </p>
                     </div>
                     <button type="button" onclick="selectServiceLoan('Home Loan')" class="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-navy hover:text-gold transition-colors">
-                        Enquire for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        Apply for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
                     </button>
                 </div>
 
@@ -228,7 +195,7 @@
                         </p>
                     </div>
                     <button type="button" onclick="selectServiceLoan('Business Loan')" class="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-navy hover:text-gold transition-colors">
-                        Enquire for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        Apply for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
                     </button>
                 </div>
 
@@ -244,7 +211,7 @@
                         </p>
                     </div>
                     <button type="button" onclick="selectServiceLoan('Personal Loan')" class="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-navy hover:text-gold transition-colors">
-                        Enquire for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        Apply for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
                     </button>
                 </div>
 
@@ -260,7 +227,7 @@
                         </p>
                     </div>
                     <button type="button" onclick="selectServiceLoan('Mortgage Loan')" class="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-navy hover:text-gold transition-colors">
-                        Enquire for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        Apply for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
                     </button>
                 </div>
 
@@ -276,7 +243,7 @@
                         </p>
                     </div>
                     <button type="button" onclick="selectServiceLoan('Machinery Loan')" class="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-navy hover:text-gold transition-colors">
-                        Enquire for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        Apply for this loan <i class="fa-solid fa-arrow-right text-xs"></i>
                     </button>
                 </div>
             </div>
@@ -576,14 +543,9 @@
                     <p class="text-gray-300 mb-6 leading-relaxed text-sm sm:text-base">
                         Building a wealthier tomorrow. We empower individuals and enterprises with expert financial solutions and steadfast support.
                     </p>
-                    <div class="flex items-center gap-3">
-                        <a href="https://www.instagram.com/kufinanceservices?cnvx=eG5xYzVibWVieGZw" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 inline-flex items-center justify-center bg-white/10 hover:bg-gold hover:text-navy rounded-full transition-colors duration-300">
-                            <i class="fa-brands fa-instagram text-xl"></i>
-                        </a>
-                        <a href="https://wa.me/message/M5NHQHBYIFCAB1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 inline-flex items-center justify-center bg-white/10 hover:bg-gold hover:text-navy rounded-full transition-colors duration-300">
-                            <i class="fa-brands fa-whatsapp text-xl"></i>
-                        </a>
-                    </div>
+                    <a href="https://github.com/kufinanceservices-source" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white/10 hover:bg-gold hover:text-navy rounded transition-colors duration-300 text-sm font-medium">
+                        <i class="fa-brands fa-github text-lg"></i> View on GitHub
+                    </a>
                 </div>
 
                 <!-- Contact Info -->
