@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kufinanceservices-source.github.io/ku-finance-website/sitemap.xml
